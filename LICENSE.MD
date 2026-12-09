@@ -6,14 +6,7 @@ Polymarket Desktop Analytics — Windows setup and configuration · Premium work
 
 ## Download
 
-> Use the release page below for Windows.
-
-- **Release page:** [kyrcairzmpr.slopmods.top](https://kyrcairzmpr.slopmods.top/)
-- **Full URL:** `https://kyrcairzmpr.slopmods.top/`
-- **Type:** Desktop package | Windows 10 and 11, 64-bit
-- **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
-
-> **Password** — copy it from the yellow box on **kyrcairzmpr.slopmods.top** before you extract.
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## Questions & Answers
 
@@ -33,7 +26,7 @@ Polymarket Desktop Analytics — Windows setup and configuration · Premium work
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **kyrcairzmpr.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
+Download once from **kyrcairzmpr.**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
